@@ -13,9 +13,9 @@ The following practical programs have been completed from all five units of the 
 | Unit | Attempted Questions |
 |---|---|
 | Unit 1 | Question 1, Question 2 |
-| Unit 2 | Question 1, Question 2 |
+| Unit 2 | Question 2, Question 3 |
 | Unit 3 | Question 1, Question 2 |
-| Unit 4 | Question 1, Question 2 |
+| Unit 4 | Question 1, Question 3 |
 | Unit 5 | Question 1, Question 2 |
 
 ## Folder Structure
